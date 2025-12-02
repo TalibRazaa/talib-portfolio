@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/TalibRazaa/talib-portfolio.git/static/css/main.7438cf16.css",
+    "main.js": "/TalibRazaa/talib-portfolio.git/static/js/main.8e7eab96.js",
+    "static/js/453.0eb76b4e.chunk.js": "/TalibRazaa/talib-portfolio.git/static/js/453.0eb76b4e.chunk.js",
+    "index.html": "/TalibRazaa/talib-portfolio.git/index.html",
+    "main.7438cf16.css.map": "/TalibRazaa/talib-portfolio.git/static/css/main.7438cf16.css.map",
+    "main.8e7eab96.js.map": "/TalibRazaa/talib-portfolio.git/static/js/main.8e7eab96.js.map",
+    "453.0eb76b4e.chunk.js.map": "/TalibRazaa/talib-portfolio.git/static/js/453.0eb76b4e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7438cf16.css",
+    "static/js/main.8e7eab96.js"
+  ]
+}
